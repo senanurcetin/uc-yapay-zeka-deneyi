@@ -1,0 +1,8 @@
+Mağaza notları
+- Her siparişin numarası tektir.
+- test@magaza.com bizim deneme siparişlerimiz, hiçbir hesaba girmez.
+- İptal edilen siparişler satış sayılmaz.
+- Net ciro = satışların tutarı eksi iade tutarı. İade, siparişin verildiği aya yazılır.
+- Kâr = net ciro eksi (satılan adet eksi iade adedi) x birim maliyet.
+- İade oranı = iade adedi / satılan adet.
+- Müşteriyi e-posta adresinden tanırız.
